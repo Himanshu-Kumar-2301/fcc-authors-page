@@ -1,6 +1,6 @@
 # FCC Authors Page
 
-A fcc authors page.
+An interactive JavaScript app that fetches and displays author information dynamically. This project demonstrates Asynchronous JavaScript (fetch API), DOM manipulation, modular code structure, and responsive UI design.
 
 ---
 
@@ -20,15 +20,17 @@ A fcc authors page.
 
 ## 📸 Screenshots
 
-![Screenshot](./assets/images/screenshot.jpeg)
+![Screenshot](./assets/images/screenshot.gif)
 
 ---
 
 ## 📚 Features
 
-- Feature 1: Brief description
-- Feature 2: Brief description
-- Feature 3: Brief description
+- **Dynamic data fetching**: Uses fetch API to retrieve author data asynchronously.
+- **Interactive UI**: Displays author details in a clean, responsive layout.
+- **Error handling**: Provides feedback if data cannot be loaded.
+- **Modular JavaScript**: Separation of concerns for scalability and readability.
+- **Responsive design**: Works seamlessly across desktop and mobile browsers.
 
 ---
 
@@ -63,8 +65,11 @@ root/
 
 ## 📌 Future Improvements
 
-- Add accessibility enhancements
-- Improve mobile responsiveness
-- Add more interactive features
+- Add search and filter functionality for authors.
+- Implement pagination or infinite scroll for large datasets.
+- Enhance accessibility with ARIA labels and keyboard navigation.
+- Improve mobile responsiveness with better layout adjustments.
 
 ## ℹ️ About
+
+This project is part of the **FreeCodeCamp JavaScript curriculum** and highlights skills in **Asynchronous JavaScript, API integration, and interactive UI design**. It serves as a practical example of building dynamic pages that fetch and render data in real time.
